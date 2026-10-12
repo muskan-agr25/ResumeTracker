@@ -9,7 +9,7 @@ const Protected = ({children})=>{
     if(loading){
         return (<main>Loading...........</main>)
     }
-    if(!usert){
+    if(!user){
       return <Navigate to={"/login"}/>
     }
     return children

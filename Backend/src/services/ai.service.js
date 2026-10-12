@@ -47,7 +47,9 @@ const prompt = `Generate an interview report for a candidate with the following 
 
     
     const response = await ai.models.generateContent({
-        model :"gemini-3-flash-preview",
+        // model :"gemini-3-flash-preview",
+         model :"gemini-2.5-flash",
+       
         contents:prompt,
         config:{
             responseMimeType  :"application/json",

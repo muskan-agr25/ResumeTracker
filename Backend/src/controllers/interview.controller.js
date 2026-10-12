@@ -22,6 +22,7 @@ async function generateinterViewReportController(req,res) {
         resume : resumeContent.text,
         selfDescription,
         jobDescription,
+        // destructure the interview report
         ...interviewreportByAi
     })
 
